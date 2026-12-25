@@ -1,0 +1,8 @@
+node_modules
+dist
+.cloudflare
+.wrangler
+.dev.vars
+*.local
+*.tsbuildinfo
+.DS_Store
